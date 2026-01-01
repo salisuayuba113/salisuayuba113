@@ -1,0 +1,43 @@
+#navbar h1,#navbar ul,
+#navbar ul li{
+    float: none;
+    border: #444 1px dotted;
+}
+#showcase .showcase-content{
+    text-align: center;
+    padding-top: 80px;
+}
+
+#home-info .info-img{
+   display: none; 
+}
+
+#home-info .info-content{
+    float: none;
+    width: 100%;
+}
+.box{
+    float: none;
+    width: 100%;
+}
+#about-info .info-right{
+    margin-top: 40px;
+    float: none;
+    width: 100%;
+} 
+#about-info .info-left{
+    float: none;
+    width: 100%;
+    min-height: 100%;
+
+}
+#contact-form .l-heading, p {
+    text-align: center;
+}
+#contact-info .box{
+    border: 1px dotted #444;
+}
+#testimonials{
+    height: 950px;
+   
+}

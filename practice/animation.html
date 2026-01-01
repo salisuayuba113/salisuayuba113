@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+    <style>
+        body {
+            background: #333;
+        }
+        
+        .box {
+            background: white;
+            width: 200px;
+            height: 200px;
+            animation-name: animate1;
+            transform: translateY();
+            animation-duration: 2s;
+            animation-iteration-count: 5;
+            animation-fill-mode: backwards;
+            animation-timing-function: ease-in-out;
+        }
+        
+        @keyframes animate1 {
+            from {
+                top: 0;
+            }
+            to {
+                background: red;
+                width: 600px;
+                top: 600px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="box"></div>
+</body>
+
+</html>

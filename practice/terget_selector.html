@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terget Slector</title>
+    <style>
+        body {
+            display: flex;
+        }
+        
+        .wrap {
+            position: absolute;
+            display: block;
+            justify-content: centers;
+            flex-wrap: nowrap;
+            background-color: #f4f3f3;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.8);
+            height: 20%;
+            width: 50%;
+            margin: 0px;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            align-items: center;
+            padding: 50px;
+            padding-bottom: 200px;
+            border-radius: 20px
+        }
+        
+        input[type='text'],
+        input[type='email'] {
+            width: 100%;
+            display: block;
+        }
+    </style>
+</head>
+
+<body>
+    <form action="">
+        <div class="wrap">
+            <input type="text" placeholder="Name"><br>
+            <input type="email" placeholder="Email"><br>
+            <input type="submit">
+        </div>
+
+    </form>
+</body>
+
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Booking Countdown (3 Weeks)</title>
+</head>
+
+<body>
+    <form action="" onclick="startCountdown()" id="bookingDate">
+
+        <label for="bookingDate">Choose a booking date:</label>
+        <input type="date" id="bookingDate" name="bookingDate">
+
+        <button>Submit</button>
+
+        <h2 id="countdownDisplay"></h2>
+    </form>
+
+    <script>
+        // Set min date to today
+        const today = new Date().toISOString().split('T')[0];
+        document.getElementById("bookingDate").setAttribute("min", today);
+
+        let countdownInterval;
+
+        function startCountdown() {
+            clearInterval(countdownInterval); // Stop any previous countdown
+
+            const inputDate = document.getElementById("bookingDate").value;
+            if (!inputDate) {
+                document.getElementById("countdownDisplay").innerHTML = "Please select a valid date.";
+                return;
+            }
+
+            // Add 21 days (3 weeks) to the selected date
+            const baseDate = new Date(inputDate + "T00:00:00");
+            const targetDate = new Date(baseDate.getTime() + 21 * 24 * 60 * 60 * 1000);
+
+            countdownInterval = setInterval(() => {
+                const now = new Date().getTime();
+                const distance = targetDate - now;
+
+                if (distance <= 0) {
+                    clearInterval(countdownInterval);
+                    document.getElementById("countdownDisplay").innerHTML = "3 weeks have passed!";
+                    return;
+                }
+
+                const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+                const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+                const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+                document.getElementById("countdownDisplay").innerHTML =
+                    `Time remaining: ${days}d ${hours}h ${minutes}m ${seconds}s`;
+            }, 1000);
+        }
+    </script>
+
+</body>
+
+</html>

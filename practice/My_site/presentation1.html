@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../fontawesome-free-6.7.2-web/css/all.css">
+    <title>Document</title>
+</head>
+<style>
+     :root {
+        --page-1-color: steelblue;
+        --page-2-color: tan;
+        --page-3-color: teal;
+        --page-4-color: slateblue;
+        --animate-speed: 2s;
+    }
+    
+    body {
+        font-family: Arial, Helvetica, sans-serif;
+        line-height: 1.4;
+        margin: 0;
+        padding: 0;
+        color: #fff;
+        overflow: hidden;
+    }
+    /* page colors */
+    
+    #page-1 {
+        background: var(--page-1-color);
+    }
+    
+    #page-2 {
+        background: var(--page-2-color);
+    }
+    
+    #page-3 {
+        background: var(--page-3-color);
+    }
+    
+    #page-4 {
+        background: var(--page-4-color);
+    }
+    
+    .page {
+        display: flex;
+        flex-direction: column;
+        height: 100vh;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        padding: 0.4rem;
+    }
+    
+    .page h1 {
+        font-size: 4rem;
+        line-height: 1.2;
+        margin: 1rem;
+    }
+    
+    .btn a {
+        display: inline-block;
+        padding: 1rem 2rem;
+        background: #f4f4f4;
+        color: #333;
+        text-decoration: none;
+        margin-top: 1rem;
+        font-size: 1.1rem;
+        border: none;
+        transition: all 0.3s ease-in;
+    }
+    
+    .btn a:hover,
+    .btn-dark a {
+        background: #333;
+        display: inline-block9;
+        color: #fff;
+    }
+    
+    .btn-dark a:hover {
+        background: #fff;
+        color: #333;
+    }
+    /* page animation */
+    
+    #page-1 h1 {
+        transform: translateY(-1200px);
+        animation: heading var(--animate-speed) forwards ease-in;
+    }
+    
+    @keyframes heading {
+        to {
+            transform: translateY(0);
+        }
+    }
+    
+    #page-1 p {
+        transform: translateX(-2000px);
+        animation: paragraph var(--animate-speed) forwards;
+    }
+    
+    @keyframes paragraph {
+        to {
+            transform: translateX(0);
+        }
+    }
+</style>
+
+<body>
+    <!-- page one -->
+    <section id="page-1" class="page">
+        <h1>Welcome To My Presentation</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolores vero corrupti excepturi. Possimus aliquid rerum eveniet, provident est veritatis neque dicta qui, placeat soluta fugiat nam illo sunt modi fugit consequatur! Sequi laborum voluptatibus
+            et ducimus eius enim dolorem cum itaque dolorum? Quia iusto nobis provident nam dolores sit voluptatum.</p>
+        <div class="btn">
+            <a href="#page-2">Next Pag <i class="fas fa-arrow-circle-down"></i></a>
+        </div>
+    </section>
+    <!-- page 2 -->
+    <section id="page-2" class="page">
+        <h1>Welcome To My Presentation</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolores vero corrupti excepturi. Possimus aliquid rerum eveniet, provident est veritatis neque dicta qui, placeat soluta fugiat nam illo sunt modi fugit consequatur! Sequi laborum voluptatibus
+            et ducimus eius enim dolorem cum itaque dolorum? Quia iusto nobis provident nam dolores sit voluptatum.</p>
+        <div class="btn">
+            <a href="#page-3">Next Page <i class="fas fa-arrow-circle-down"></i></a>
+        </div>
+        <div class="btn btn-dark">
+            <a href="#page-1">Previous Page <i class="fas fa-arrow-circle-up"></i></a>
+        </div>
+    </section>
+    <!-- page 3 -->
+    <section id="page-3" class="page">
+        <h1>Welcome To My Presentation</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolores vero corrupti excepturi. Possimus aliquid rerum eveniet, provident est veritatis neque dicta qui, placeat soluta fugiat nam illo sunt modi fugit consequatur! Sequi laborum voluptatibus
+            et ducimus eius enim dolorem cum itaque dolorum? Quia iusto nobis provident nam dolores sit voluptatum.</p>
+        <div class="btn">
+            <a href="#page-4">Next Page <i class="fas fa-arrow-circle-down"></i></a>
+        </div>
+        <div class="btn btn-dark">
+            <a href="#page-2">Previous Page <i class="fas fa-arrow-circle-up"></i></a>
+        </div>
+    </section>
+    <!-- page 2 -->
+    <section id="page-4" class="page">
+        <h1>Welcome To My Presentation</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolores vero corrupti excepturi. Possimus aliquid rerum eveniet, provident est veritatis neque dicta qui, placeat soluta fugiat nam illo sunt modi fugit consequatur! Sequi laborum voluptatibus
+            et ducimus eius enim dolorem cum itaque dolorum? Quia iusto nobis provident nam dolores sit voluptatum.</p>
+
+        <div class="btn btn-dark">
+            <a href="#page-3">Previous Page <i class="fas fa-arrow-circle-up"></i></a>
+        </div>
+    </section>
+
+</body>
+
+</html>

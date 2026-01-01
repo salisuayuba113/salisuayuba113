@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .main-container {
+            display: flex;
+            align-items: center;
+            justify-items: center;
+            justify-content: center;
+            position: relative;
+            margin: 20px;
+        }
+        
+        .cycle {
+            border: 5px solid;
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            position: absolute;
+            top: 25%;
+            left: 25%;
+        }
+        
+        .cycle-1 {
+            border-color: red;
+            animation: animate1 2s ease-in infinite
+        }
+        
+        .cycle-2 {
+            border-color: yellow;
+            animation: animate1 3s ease infinite
+        }
+        
+        .cycle-3 {
+            border-color: blue;
+            animation: animate1 4s ease-out infinite
+        }
+        
+        @keyframes animate1 {
+            0% {
+                /* left: 20px; */
+                transform: rotateX(30deg);
+            }
+            50% {
+                /* left: 0; */
+                transform: rotateY(-270deg);
+            }
+            100% {
+                /* left: 2; */
+                transform: rotateX(-30deg);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="nain-container">
+        <div class="cycle cycle-1"></div>
+        <div class="cycle cycle-2"></div>
+        <div class="cycle cycle-3"></div>
+    </div>
+</body>
+
+</html>

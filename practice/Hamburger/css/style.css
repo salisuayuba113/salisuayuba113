@@ -1,0 +1,11 @@
+:root {
+    --primary-color: rgba(13, 110, 139, 0.75);
+    --secondary-color: rgb(229, 148, 0, 0.9);
+    --overlay-color: rgb(24, 39, 51, 0.85);
+    --t-color: lightgreen;
+    
+}
+
+body {
+    background-color: var(--t-color);
+}
